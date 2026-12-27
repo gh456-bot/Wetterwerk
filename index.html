@@ -39,7 +39,7 @@ kbd{font:700 14px/1 inherit;font-family:inherit;display:inline-grid;place-items:
 .card.on{border-color:var(--red);background:#fff}.card .n{position:absolute;right:9px;top:8px;background:var(--pet);color:#fff;border-radius:12px;padding:1px 10px;font-weight:700}.card.wide{grid-column:1/-1;grid-template:auto auto/72px 1fr auto;gap:0 12px;align-items:center;padding:8px 14px}.card.wide img{width:72px;height:72px;grid-row:span 2}.card.wide .p{grid-column:3;grid-row:1/3;margin:0}.card.wide small{grid-column:2;align-self:start}.card.lock{opacity:1;color:var(--soft);place-content:center;text-align:center;min-height:150px;cursor:default}
 button:focus-visible,input:focus-visible,textarea:focus-visible{outline:4px solid var(--yel);outline-offset:1px}.pad button:focus,.pad input:focus{outline:4px solid var(--yel);outline-offset:1px}#shop .card:focus-visible,.pad #shop .card:focus{outline-color:var(--red)}
 #info{background:var(--pale);padding:16px 18px 20px;overflow-y:auto}#info>img{display:block;width:100%;height:min(210px,19vh);object-fit:contain}#info h3{font-size:26px;margin-bottom:5px}
-.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 10px}.flow span{display:flex;align-items:center;gap:4px;background:#fff;border-radius:12px;padding:2px 10px 2px 4px;font-weight:600}.flow img{width:34px;height:34px}.flow em{font-style:normal;font-weight:800;font-size:22px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 10px}.flow span{display:flex;align-items:center;gap:4px;background:#fff;border-radius:12px;padding:2px 10px 2px 4px;font-weight:600}#info .flow span span{display:inline;padding:0}.flow b{font-weight:600;line-height:1.2}.flow img{width:34px;height:34px}.flow em{font-style:normal;font-weight:800;font-size:22px}
 dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:0 0 12px}dt{color:var(--soft)}dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
 .btn{display:flex;width:100%;min-height:48px;align-items:center;gap:9px;padding:6px 13px;border-radius:13px;background:var(--red);color:#fff;font-weight:700;margin-top:9px;text-align:left}.btn span{flex:1;line-height:1.15}.btn i{font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap}.btn.alt{background:var(--pet)}.btn[disabled]{background:#d2dcda;color:#43585f;cursor:default}
 .warn{color:#a83012;font-weight:600}.q{color:var(--soft)}.big{font-size:44px;font-weight:800;line-height:1}
@@ -49,6 +49,12 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:0 0 12px}dt{c
 #mach .in{overflow-y:auto;padding:10px 18px 18px}#mach .top{display:flex;gap:14px;align-items:center}#mach .top img{width:120px;height:120px;object-fit:contain;margin:-4px 0}#mach .top p{margin:3px 0 0}#mach .big{font-size:36px}#mach h3{font-size:20px;margin:12px 0 6px}#mach .bar+p,#mach h3+p{margin:4px 0 2px;font-size:15px}
 #mach .three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#mach .three .btn{flex-direction:column;gap:0;text-align:center;min-height:58px;justify-content:center;font-size:20px}#mach .three i{font-size:15px}#mach .three span{flex:none}#mach .two{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}#mach .btn{margin-top:7px;min-height:46px}#mach .two .btn{font-size:15px;padding:6px 11px}
 .sp{display:flex;gap:9px;padding:9px 13px;border-radius:13px;background:var(--pale);color:var(--soft);font-weight:600;margin-top:7px}.sp span{flex:1}.sp i{font-style:normal}.sp.own{background:#cfe6d6;color:#175c3a}
+/* Erklärungen */
+#info h3{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}.kopf>div{min-width:0}
+#info h4,.lex h4{font-size:17px;margin:14px 0 5px;color:var(--pet)}#info .d,.lex .d{margin:0;font-size:16px;line-height:1.35}.kopf{display:flex;gap:12px;align-items:center;margin-bottom:8px}#info .kopf img{width:104px;height:104px;object-fit:contain;flex:none;margin:0}.kopf h3{margin:0 0 3px}
+.need{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#fff;color:var(--ink);border-radius:13px;padding:5px 12px 5px 6px;margin-top:6px;min-height:52px;font-weight:600}.need img{width:46px;height:46px;object-fit:contain;flex:none;margin:0}.need span{flex:1;min-width:0}.need b,.need small{display:block}.need small{font-size:14px;font-weight:500;color:var(--soft)}.need i{font-style:normal;text-align:right;color:#175c3a;font-size:15px}.need.miss i{color:var(--red)}.lex .need{background:var(--pale)}
+.les{display:none;margin:10px 0 0;color:var(--soft);font-weight:600;font-size:15px;align-items:center;gap:8px}.pad .les{display:flex}
+@media(max-height:480px){#info .kopf{margin-bottom:2px}#info .kopf img{width:58px;height:58px}#info .kopf .d{display:none}#info h3{font-size:21px}.need{min-height:46px;margin-top:4px}.need img{width:36px;height:36px}#info h4{margin:7px 0 2px}}
 /* Hauptmenü */
 #menu{position:fixed;inset:0;z-index:8;color:#fff;overflow-y:auto}#menu .side{min-height:100%;width:min(470px,100%);background:var(--pet);padding:clamp(20px,6vh,64px) clamp(20px,4vw,48px);display:flex;flex-direction:column;justify-content:center}
 #menu h1{font-size:clamp(50px,8vh,76px);letter-spacing:-.01em}#menu h2{font-size:34px;margin-bottom:12px}#menu .lead{font-size:19px;color:#cfe5e3;margin:8px 0 22px;max-width:34ch}
@@ -58,8 +64,8 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:0 0 12px}dt{c
 .keys{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:18px;align-items:center;margin-bottom:14px}.keys kbd{height:30px;min-width:34px;justify-self:start}
 textarea{width:100%;font:16px monospace;border-radius:10px;border:0;padding:8px;color:var(--ink);background:#fff;user-select:text;-webkit-user-select:text}
 @media(max-width:760px),(max-height:480px){#mach{right:0;top:0;bottom:0;border-radius:0}#mach .top img{width:88px;height:88px}#shop{inset:0;border-radius:0}#shop header{padding:5px 12px;gap:12px}#list{grid-template-columns:repeat(auto-fill,minmax(145px,1fr));padding:10px;gap:8px}.card img{height:84px}#shop h2{font-size:22px}#cash{font-size:22px}#cinc{display:none}#tabs button{height:44px;padding:0 10px;font-size:16px}#tabs .on{height:39px}#shop nav{padding:0 6px}#goal{top:auto;bottom:8px;max-width:46vw;font-size:14px;padding:5px 10px;left:50%}#order{width:210px;top:72px;padding:5px 9px 7px}#order img{width:34px;height:34px}#order{grid-template-columns:34px 1fr}#money{left:10px;top:10px}#order{left:10px}#money b{font-size:24px}#money svg{width:32px;height:32px}#target{max-width:min(420px,96vw);padding:7px 10px;bottom:62px}.touch #target{bottom:auto;top:calc(50% + 24px)}}
-@media(max-height:760px){#info{padding:10px 16px 12px}#info>img{height:13vh}#info h3{font-size:23px}.flow{margin:4px 0 6px}#info .d{display:none}#info dl{margin-bottom:4px;gap:0 14px}.btn{min-height:44px;margin-top:6px}}
-@media(max-width:620px){#mach{top:34vh;border-radius:20px 20px 0 0}.wrap{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}#info{max-height:46vh;padding:10px 14px 14px}#info>img{display:none}#info dl,#info .d{display:none}#list{grid-template-columns:repeat(auto-fill,minmax(145px,1fr));padding:10px;gap:8px}.card img{height:84px}#goal{bottom:auto;top:176px;left:10px;transform:none;max-width:210px;text-align:left}#toasts{top:236px}#hints{display:none}}
+@media(max-height:760px){#info{padding:10px 16px 12px}#info>img{height:13vh}#info h3{font-size:23px}.flow{margin:4px 0 6px}#info dl{margin-bottom:4px;gap:0 14px}.btn{min-height:44px;margin-top:6px}}
+@media(max-width:620px){#mach{top:34vh;border-radius:20px 20px 0 0}.wrap{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}#info{max-height:46vh;padding:10px 14px 14px}#info>img{display:none}#info dl,#list{grid-template-columns:repeat(auto-fill,minmax(145px,1fr));padding:10px;gap:8px}.card img{height:84px}#goal{bottom:auto;top:176px;left:10px;transform:none;max-width:210px;text-align:left}#toasts{top:236px}#hints{display:none}}
 
 /* Platz für Kamera-Aussparung und Balken, wenn das Spiel vom Home-Bildschirm startet */
 :root{--o:env(safe-area-inset-top,0px);--u:env(safe-area-inset-bottom,0px);--l:env(safe-area-inset-left,0px);--r:env(safe-area-inset-right,0px)}
@@ -101,29 +107,67 @@ const G = (() => {
     fog:  {n:'Wolkensauger', need:{}, rate:1, cost:10, d:'Ein Industriegebläse zieht Wolken aus der Luft. Jedes freie Nachbarfeld bringt 15 % mehr.'},
     cloud:{n:'Kondensator', need:{fog:2}, rate:.6, cost:60, d:'Kühlt Wolken an Kupferschlangen ab, bis Wasser abtropft.'},
     rain: {n:'Abfüllanlage', need:{cloud:2}, rate:.4, cost:300, d:'Füllt sauberes Wolkenwasser in Flaschen.'},
+    wash:{n:'Wäscherei', need:{cloud:4}, rate:0.4, cost:700, d:'Wäscht Bettwäsche mit weichem Wolkenwasser.'},
     sun:  {n:'Eisfabrik', need:{cloud:3}, rate:.4, cost:1800, d:'Friert Wasser zu klaren Eisblöcken.'},
     wind: {n:'Wasserkraftwerk', need:{cloud:3}, rate:.4, cost:1e4, d:'Wasser stürzt durch eine Turbine und macht Strom.'},
+    fish:{n:'Fischzucht', need:{cloud:5,wind:1}, rate:0.35, cost:30000, d:'Zieht Fische in einem runden Becken mit frischem Wasser groß.'},
     snow: {n:'Gewächshaus', need:{cloud:3,wind:1}, rate:.35, cost:8e4, d:'Obst unter Glas, mit Wolkenwasser gegossen und mit Strom beleuchtet.'},
     lim:  {n:'Limonadenfabrik', need:{rain:2,sun:1,snow:1}, rate:.3, cost:8e5, d:'Mischt Wasser, Eis und Obst zu kalter Limonade.'},
+    cool:{n:'Tiefkühlwerk', need:{fish:2,sun:2,wind:1}, rate:0.3, cost:2.5e06, d:'Friert frischen Fisch in Minuten ein.'},
     cream:{n:'Eiscremefabrik', need:{sun:3,snow:2,wind:1}, rate:.3, cost:6e6, d:'Rührt Eis und Obst zu Eiscreme.'},
     bolt: {n:'Elektrolyseur', need:{cloud:4,wind:3}, rate:.3, cost:3.5e7, d:'Spaltet Wasser mit Strom und fängt den Wasserstoff auf.'},
+    oxy:{n:'Luftzerleger', need:{fog:6,wind:3}, rate:0.3, cost:8e07, d:'Kühlt Wolkenluft, bis sie flüssig wird, und trennt sie in ihre Gase.'},
     dung: {n:'Düngerwerk', need:{bolt:2,wind:2}, rate:.25, cost:2.5e8, d:'Verbindet Wasserstoff mit Stickstoff aus der Luft zu Dünger.'},
+    steel:{n:'Stahlwerk', need:{bolt:2,oxy:1,wind:3}, rate:0.25, cost:6e08, d:'Schmilzt alten Schrott mit Strom und Wasserstoff zu neuem Stahl.'},
     bow:  {n:'Brennstoffzellenwerk', need:{bolt:3,wind:3}, rate:.25, cost:1.6e9, d:'Baut Brennstoffzellen und füllt sie mit Wasserstoff.'},
+    batt:{n:'Batteriefabrik', need:{wind:6,steel:1,cloud:3}, rate:0.25, cost:5e09, d:'Wickelt Batteriezellen und lädt sie zum ersten Mal auf.'},
     chip: {n:'Chipfabrik', need:{cloud:8,wind:5,bow:1}, rate:.2, cost:1.2e10, d:'Spült Mikrochips im Reinraum mit Reinstwasser.'},
+    robo:{n:'Roboterwerk', need:{chip:1,batt:1,steel:2}, rate:0.2, cost:4e10, d:'Baut Roboter, die später selbst in Fabriken arbeiten.'},
     rock: {n:'Treibstoffwerk', need:{bolt:6,chip:1}, rate:.2, cost:1e11, d:'Verflüssigt Wasserstoff bei minus 253 Grad für Raketen.'},
-    fus:  {n:'Fusionsreaktor', need:{cloud:20,rock:1,chip:2}, rate:.15, cost:9e11, d:'Verschmilzt Deuterium aus Wolkenwasser zu Helium.'}
+    sat:{n:'Satellitenwerk', need:{chip:2,robo:1,rock:1}, rate:0.15, cost:3.5e11, d:'Baut Wettersatelliten im Reinraum und macht sie startklar.'},
+    fus:  {n:'Fusionsreaktor', need:{cloud:20,rock:1,chip:2}, rate:.15, cost:9e11, d:'Verschmilzt Deuterium aus Wolkenwasser zu Helium.'},
+    quant:{n:'Quantenrechner', need:{chip:4,oxy:8,fus:1}, rate:0.12, cost:8e12, d:'Rechnet das Wetter von morgen mit eiskalten Quantenbits aus.'},
+    port:{n:'Raumhafen', need:{sat:1,rock:4,robo:1,quant:1}, rate:0.1, cost:8e13, d:'Bringt Satelliten und Gäste mit einer Kapsel ins All.'}
   };
   const R = { // was die Maschine liefert; p = Grundpreis
     fog:{n:'Wolken',p:1},cloud:{n:'Wasser',p:3},rain:{n:'Wasserflaschen',p:12},sun:{n:'Eis',p:24},wind:{n:'Strom',p:34},snow:{n:'Obst',p:110},
     lim:{n:'Limonade',p:360},cream:{n:'Eiscreme',p:800},bolt:{n:'Wasserstoff',p:300},dung:{n:'Dünger',p:1700},bow:{n:'Brennstoffzellen',p:3000},
-    chip:{n:'Mikrochips',p:9000},rock:{n:'Raketentreibstoff',p:32000},fus:{n:'Fusionsenergie',p:2e5}
+    chip:{n:'Mikrochips',p:9000},rock:{n:'Raketentreibstoff',p:32000},fus:{n:'Fusionsenergie',p:2e5},
+    wash:{n:'Saubere Wäsche',p:18},fish:{n:'Fische',p:75},cool:{n:'Tiefkühlfisch',p:560},oxy:{n:'Flüssiggas',p:550},steel:{n:'Stahl',p:2600},batt:{n:'Batterien',p:6500},robo:{n:'Roboter',p:34000},sat:{n:'Satelliten',p:150000},quant:{n:'Vorhersagen',p:900000},port:{n:'Raumflüge',p:5e6}
+  };
+  const TXT = {
+    fog:'Der große Ventilator oben im Trichter saugt feuchte Luft an. Unten kommt sie dicht gepackt als Wolke heraus. Lass die Felder daneben frei, dann bekommt er mehr Luft.',
+    cloud:'Eine Wolke besteht aus winzigen Tröpfchen. An den kalten Kupferrohren werden daraus große Tropfen, die in den blauen Tank laufen. Fast alle anderen Maschinen brauchen dieses Wasser.',
+    rain:'Ein Band schiebt leere Flaschen unter die Düsen. Jede Düse füllt eine Flasche, danach kommt der Deckel drauf. Wasser in Flaschen ist viermal so viel wert wie loses Wasser.',
+    wash:'Regenwasser enthält kaum Kalk, deshalb wird Wäsche damit besonders weich. Die Trommel dreht sich, Wasser und Seife lösen den Schmutz.',
+    sun:'Ein Kältemittel nimmt dem Wasser die Wärme weg, bis es bei null Grad gefriert. Der Ventilator bläst die Wärme nach draußen.',
+    wind:'Das Wasser fällt durch ein dickes Rohr und trifft auf das Schaufelrad. Das Rad dreht den grünen Generator, und der macht Strom.',
+    fish:'Fische atmen im Wasser und brauchen darin viel Sauerstoff. Pumpen halten das Becken in Bewegung und mischen Luft hinein. Deshalb braucht die Zucht auch Strom.',
+    snow:'Das Glas lässt Licht herein und hält die Wärme fest. Lampen und Bewässerung sorgen dafür, dass das ganze Jahr Obst wächst.',
+    lim:'In den zwei Kesseln werden Obstsaft und Wasser verrührt und mit Eis gekühlt. Danach läuft die Limonade in Flaschen.',
+    cool:'Je schneller Fisch gefriert, desto kleiner bleiben die Eiskristalle und desto frischer schmeckt er später. Dafür blasen starke Gebläse eiskalte Luft über das Eis.',
+    cream:'Das Rührwerk schlägt Luft unter die kalte Masse. So wird Eiscreme cremig und nicht steinhart.',
+    bolt:'Wasser besteht aus Wasserstoff und Sauerstoff. Strom fließt durch die Platten und trennt beide. Der Wasserstoff kommt in die weißen Tanks.',
+    oxy:'Bei fast minus 200 Grad wird Luft flüssig. In der hohen Säule trennen sich Stickstoff und Sauerstoff, weil sie bei verschiedenen Temperaturen sieden.',
+    dung:'Unter hohem Druck verbindet sich Wasserstoff mit Stickstoff zu Ammoniak. Daraus entstehen Körner, die Pflanzen beim Wachsen helfen.',
+    steel:'Zwischen den schwarzen Elektroden springt ein Lichtbogen über, heißer als 3.000 Grad. Er schmilzt den Schrott. Wasserstoff und Sauerstoff helfen beim Reinigen.',
+    bow:'In einer Brennstoffzelle wird aus Wasserstoff und Luft wieder Strom, übrig bleibt nur Wasser. Der Roboterarm stapelt die dünnen Platten.',
+    batt:'Dünne Folien werden aufgewickelt und in einen Stahlbecher gesteckt. Beim ersten Laden wandern geladene Teilchen von einer Seite zur anderen und bleiben dort, bis man Strom braucht.',
+    chip:'Auf runden Scheiben entstehen Muster, die tausendmal dünner sind als ein Haar. Schon ein Staubkorn stört, deshalb wird ständig mit reinstem Wasser gespült.',
+    robo:'Chips sind das Gehirn, Batterien geben Kraft, Stahl bildet das Skelett. Arme setzen die Teile zusammen, danach lernt der Roboter laufen.',
+    rock:'Wasserstoff wird erst bei minus 253 Grad flüssig. Dann passt sehr viel davon in den Tank einer Rakete.',
+    sat:'Goldfarbene Folie schützt vor Hitze und Kälte im All. Die Solarflügel machen Strom, die Schüssel funkt Wolkenbilder zur Erde.',
+    fus:'Starke Magnete halten einen über 100 Millionen Grad heißen Ring in der Schwebe. Darin verschmelzen Wasserstoffkerne wie in der Sonne und geben viel Energie ab.',
+    quant:'Der goldene Leuchter hängt in fast völliger Kälte, denn Wärme stört die Quantenbits. Sie können vieles gleichzeitig durchrechnen, zum Beispiel das Wetter.',
+    port:'Hier läuft alles zusammen: Der Quantenrechner sucht das beste Startwetter, Roboter betanken die Kapsel, und sie bringt den Satelliten in seine Bahn.'
   };
   const KS = Object.keys(K);
+  for (const k of KS) { K[k].e=TXT[k]; K[k].by=KS.filter(q=>K[q].need[k]); }
   const WX = { // natürliches Wetter
-    rain:{n:'Regen',e:'Wolkensauger und Kondensatoren ×2',k:['fog','cloud']},
-    sun:{n:'Sonnenschein',e:'Gewächshäuser und Limonade ×2',k:['snow','lim']},
-    wind:{n:'Sturm',e:'Wasserkraft und Wolkensauger ×2',k:['wind','fog']},
-    snow:{n:'Schneefall',e:'Eis und Eiscreme ×2',k:['sun','cream']}
+    rain:{n:'Regen',e:'Wolkensauger, Kondensatoren und Fischzucht ×2',k:['fog','cloud','fish']},
+    sun:{n:'Sonnenschein',e:'Gewächshäuser, Limonade und Wäscherei ×2',k:['snow','lim','wash']},
+    wind:{n:'Sturm',e:'Wasserkraft, Wolkensauger und Luftzerleger ×2',k:['wind','fog','oxy']},
+    snow:{n:'Schneefall',e:'Eis, Eiscreme und Tiefkühlwerk ×2',k:['sun','cream','cool']}
   };
   const SEAS = [{n:'Frühling',w:'rain'},{n:'Sommer',w:'sun'},{n:'Herbst',w:'wind'},{n:'Winter',w:'snow'}];
   const names = {
@@ -133,7 +177,17 @@ const G = (() => {
     lim:['Frische Zitronen','Großes Rührwerk','Kohlensäure','Geheimrezept','Weltmarke'], cream:['Sahnepumpe','Waffelbäcker','Neue Sorten','Tiefkühlflotte','Sternekoch'],
     bolt:['Platinelektroden','Mehr Zellen','Membrantechnik','Hochdruck','Katalysator'], dung:['Feinere Körner','Heißer Reaktor','Doppelkolonne','Silozug','Bodenlabor'],
     bow:['Dünnere Membran','Montageroboter','Titanplatten','Zellstapel','Dauerläufer'], chip:['Sauberere Luft','Feinere Linien','Größere Scheiben','Lichtmaschine','Zwei Nanometer'],
-    rock:['Isolierte Tanks','Turbopumpe','Kryoverdichter','Doppelstart','Mondvertrag'], fus:['Stärkere Magnete','Heißeres Plasma','Lithiummantel','Dauerbrand','Kleine Sonne']
+    rock:['Isolierte Tanks','Turbopumpe','Kryoverdichter','Doppelstart','Mondvertrag'], fus:['Stärkere Magnete','Heißeres Plasma','Lithiummantel','Dauerbrand','Kleine Sonne'],
+    wash:['Größere Trommel','Warmwasser','Schleudergang','Dampfbügler','Hotelkette'],
+    fish:['Mehr Sauerstoff','Futterautomat','Strömungspumpe','Tiefes Becken','Meeresbiologen'],
+    cool:['Kältere Gebläse','Eisbett','Schockfroster','Kühlkette','Polarhafen'],
+    oxy:['Bessere Isolierung','Doppelverdichter','Hohe Kolonne','Expansionsturbine','Edelgasfang'],
+    steel:['Dickere Elektroden','Schaumschlacke','Stranggießer','Walzstraße','Grüner Stahl'],
+    batt:['Dünnere Folien','Trockenraum','Schnelllader','Festkörperzellen','Gigafabrik'],
+    robo:['Feinere Gelenke','Bessere Augen','Zweite Linie','Lernende Hände','Roboter bauen Roboter'],
+    sat:['Goldfolie','Größere Segel','Ionenantrieb','Serienbau','Satellitenschwarm'],
+    quant:['Tiefere Kälte','Mehr Quantenbits','Fehlerkorrektur','Verschränkung','Wetterorakel'],
+    port:['Zweite Rampe','Hitzeschild','Bordküche','Mondshuttle','Marsfenster']
   };
   const TC = [15,400,1.2e4,5e5,3e7], UP = [];
   for (const k of KS) names[k].forEach((n,i) => UP.push({id:k+i,k,n,c:K[k].cost*TC[i],d:K[k].n+' ×2',ok:s=>count(k,s)>0&&(!i||s.up[k+(i-1)])}));
@@ -434,7 +488,58 @@ const Models = (() => {
     fus(k,p) { pad(k); k.c('dark',1.3,.35,0,.35,0,{n:36}).c('galv',1.2,.1,0,.57,0,{n:36});
       k.t('steel',.78,.36,0,1.3,0,{n:40}); for(let i=0;i<12;i++){const a=i/12*PI*2;k.t(i%2?'copper':'blue',.46,.06,Math.cos(a)*.78,1.3,Math.sin(a)*.78,{rx:0,ry:-a,n:22});k.b('galv',.08,.5,.08,Math.cos(a)*1.05,.75,Math.sin(a)*1.05);}
       k.c('copper',.22,1.9,0,1.5,0,{n:20}); for(let i=0;i<9;i++)k.t('brass',.225,.02,0,.75+i*.18,0,{n:18}); k.c('white',.35,.2,0,2.5,0).c('lampB',.2,.05,0,2.62,0); for(let i=0;i<3;i++){const a=i*PI*2/3+.3;k.pipe('steel',.05,[0,2.5,0],[Math.cos(a)*1.2,2.5,Math.sin(a)*1.2],[Math.cos(a)*1.25,.4,Math.sin(a)*1.25]);} k.t('yellow',1.28,.03,0,.54,0,{n:36});
-      p.t('plasma',.78,.05,0,.42,0,{n:36}).t('plasma',.78,.05,0,-.42,0,{n:36}); for(let i=0;i<6;i++){const a=i/6*PI*2;p.s('plasma',.09,Math.cos(a)*1.17,0,Math.sin(a)*1.17);} return ['y',0,1.3,0,2.5]; }
+      p.t('plasma',.78,.05,0,.42,0,{n:36}).t('plasma',.78,.05,0,-.42,0,{n:36}); for(let i=0;i<6;i++){const a=i/6*PI*2;p.s('plasma',.09,Math.cos(a)*1.17,0,Math.sin(a)*1.17);} return ['y',0,1.3,0,2.5]; },
+    wash(k,p,g) { pad(k);
+      k.b('white',2.5,2,1.4,0,1.2,-.6).b('teal',2.52,.2,1.42,0,2.02,-.6).b('galv',2.6,.08,1.5,0,2.24,-.6).t('steel',.62,.07,-.45,1.12,.12,{rx:0,n:34}).t('dark',.54,.03,-.45,1.12,.15,{rx:0,n:30}).c('dark',.55,.06,-.45,1.12,.08,{rx:PI/2,n:30}).b('steel',.07,.3,.1,.24,1.12,.2);
+      g.c('glass',.52,.02,-.45,1.12,.2,{rx:PI/2,n:28}); k.b('cream',.9,.3,.05,.7,1.72,.12).b('screen',.34,.16,.02,.52,1.72,.15); for(let i=0;i<3;i++)k.c(['red','blue','green'][i],.045,.04,.85+i*.13,1.72,.16,{rx:PI/2,n:12});
+      k.b('steel',1,.05,.6,.8,.75,.55); for(const x of [.36,1.24])for(const z of [.3,.8])k.b('galv',.05,.58,.05,x,.46,z); const c=['cremeW',[0x86b7cf,0,.95],[0xe4b8a9,0,.95],'cremeW',[0xd9cf9a,0,.95]]; for(let i=0;i<5;i++)k.b(c[i],.36,.075,.42,.58,.82+i*.08,.55,(i%2)*.06).b(c[(i+2)%5],.36,.075,.42,1.02,.82+i*.08,.55,-(i%2)*.05);
+      k.c('steel',.18,.9,-.9,2.65,-.8,{n:18}).c('dark',.24,.06,-.9,3.12,-.8,{n:18}); k.pipe('blue',.07,[1.36,.2,-.9],[1.36,2.5,-.9],[.7,2.5,-.9],[.7,2.2,-.9]);
+      for(let i=0;i<5;i++){const a=i*1.25;p.b(c[i],.36,.1,.24,Math.cos(a)*.27,0,Math.sin(a)*.27,-a+.4);} p.c('steel',.07,.05,0,0,0); return ['z',-.45,1.12,.14,3.2]; },
+    fish(k,p) { pad(k);
+      k.add(new T.CylinderGeometry(1.2,1.2,1.05,seg(40),1,true),'blue',0,.7,0).t('steel',1.2,.05,0,1.22,0,{n:40}).t('steel',1.21,.03,0,.7,0,{n:40}).t('steel',1.21,.035,0,.22,0,{n:40}).c([0x1f6f8f,.15,.07],1.17,.04,0,1.02,0,{n:40}); for(let i=0;i<10;i++){const a=i/10*PI*2;k.b('galv',.06,1.02,.07,Math.cos(a)*1.23,.7,Math.sin(a)*1.23,-a);}
+      k.c('white',.3,.7,-.95,2.5,-.95,{n:20}).l('white',[[.05,0],[.3,.35]],-.95,1.8,-.95,{n:20}).l('galv',[[.32,0],[0,.2]],-.95,2.85,-.95,{n:20}); for(const [x,z] of [[-1.2,-1.2],[-.7,-1.2],[-1.2,-.7]])k.b('galv',.06,2.2,.06,x,1.3,z); k.pipe('galv',.05,[-.95,1.85,-.95],[-.75,1.6,-.75],[-.55,1.4,-.55]);
+      k.pipe('teal',.08,[1.3,.2,-.8],[1.3,1.5,-.8],[.8,1.5,-.6],[.8,1.05,-.6]); k.b('galv',2.3,.05,.3,0,1.3,.98).b('yellow',2.3,.03,.03,0,1.85,1.12); for(const x of [-1.1,0,1.1])k.b('yellow',.035,.56,.035,x,1.58,1.12); panel(k,1.05,1.05,1.25);
+      for(let i=0;i<7;i++){const a=i/7*PI*2,q=.5+(i%3)*.2,x=Math.cos(a)*q,z=Math.sin(a)*q,M=i%2?[0xe0702a,.1,.35]:[0xb9c4c8,.5,.3];p.add(new T.SphereGeometry(.13,seg(12),seg(8)),M,x,0,z,0,-a,0,[.42,.55,1.5]).add(new T.ConeGeometry(.1,.16,4),M,x-Math.sin(a)*-.24*-1,0,z+Math.cos(a)*-.24,PI/2,0,a,[.35,1,1]).add(new T.ConeGeometry(.05,.12,4),M,x,.08,z);} return ['y',0,1.04,0,-.9]; },
+    cool(k,p) { pad(k);
+      k.b('white',2.6,1.95,1.5,0,1.25,-.55).b('blue',2.62,.3,1.52,0,1.6,-.55); for(let i=0;i<14;i++)k.b('white',.05,1.75,.04,-1.2+i*.185,1.25,.22); k.b('steel',1,1.6,.06,-.6,1.1,.25).b('galv',.05,1.5,.05,-.6,1.1,.3).b('dark',.06,.4,.07,-.5,1.1,.32);
+      k.b('galv',2.3,.5,1.1,0,2.5,-.55); for(const x of [-.6,.6])k.c('dark',.42,.06,x,2.77,-.55,{n:26}).t('steel',.43,.03,x,2.8,-.55,{n:26}); vents(k,'dark',2,5,0,2.32,.02);
+      for(const [x,z] of [[.35,.75],[.95,.75]]){k.b('blue',.52,.26,.6,x,.36,z).b('ice',.46,.05,.54,x,.5,z);for(let i=0;i<3;i++)k.add(new T.SphereGeometry(.1,seg(10),seg(8)),[0xaab8bd,.55,.28],x-.14+i*.14,.55,z,0,.12*i,0,[.45,.5,2.1]).add(new T.ConeGeometry(.08,.12,4),[0x8fa0a6,.55,.3],x-.14+i*.14,.55,z-.26,PI/2,0,0,[.4,1,1]);}
+      k.b('ice',.5,.5,.5,-.7,.42,.85,.3).b('ice',.3,.28,.3,-1.1,.32,1.05,.7); panel(k,.75,1.15,.32); k.pipe('copper',.05,[1.36,.3,-.3],[1.36,2.5,-.3],[1.15,2.5,-.3]); fan(p,5,.36,'galv'); return ['y',-.6,2.81,-.55,13]; },
+    oxy(k,p) { pad(k);
+      k.c('white',.48,2.9,-.7,1.75,-.6,{n:30}).s('white',.48,-.7,3.2,-.6,[1,.5,1]); for(const y of [.9,1.7,2.5])k.t('blue',.49,.035,-.7,y,-.6,{n:30}); k.c('ice',.485,.45,-.7,.5,-.6,{n:30}); ladder(k,-.7,.0,2.9);
+      k.c('steel',.42,1.7,.55,1.05,-.75,{rz:PI/2,n:28}).s('steel',.42,1.4,1.05,-.75,[.35,1,1]).s('steel',.42,-.02,1.05,-.75,[.35,1,1]); for(const x of [.1,1])k.b('galv',.12,.55,.8,x,.45,-.75);
+      for(let i=0;i<6;i++){k.c('galv',.05,1.5,-.05+i*.24,1.0,.75,{n:10});k.b('ice',.17,1.35,.03,-.05+i*.24,1.02,.75).b('ice',.03,1.35,.17,-.05+i*.24,1.02,.75);} k.pipe('galv',.045,[-.05,1.75,.75],[-.05,1.95,.75],[1.15,1.95,.75],[1.15,1.75,.75]); k.pipe('steel',.07,[-.7,3.4,-.6],[-.7,3.52,-.6],[.55,3.52,-.75],[.55,1.45,-.75]);
+      k.b('green',.7,.6,.55,-.95,.5,.75).c('dark',.24,.06,-.95,.55,1.04,{rx:PI/2}); panel(k,.6,2.1,-.2); fan(p,6,.2,'galv'); return ['z',-.95,.55,1.09,15]; },
+    steel(k,p) { pad(k);
+      k.c('dark',.82,1.05,-.4,.95,-.45,{n:32}).l('stain',[[.86,0],[.8,.25],[.45,.45],[.3,.46]],-.4,1.48,-.45,{n:32}).t('galv',.84,.05,-.4,1.45,-.45,{n:32}).t('flame',.8,.035,-.4,1.5,-.45,{n:32}); for(let i=0;i<3;i++){const a=i/3*PI*2;k.c('black',.09,1.5,-.4+Math.cos(a)*.2,2.55,-.45+Math.sin(a)*.2,{n:12}).c('copper',.12,.12,-.4+Math.cos(a)*.2,2.75,-.45+Math.sin(a)*.2,{n:12});}
+      k.b('galv',.14,2.9,.14,-1.25,1.65,-1.1).b('galv',.14,2.9,.14,.45,1.65,-1.1).b('yellow',1.95,.2,.2,-.4,3.1,-1.1).b('yellow',.2,.2,.9,-.4,3.1,-.7); for(let i=0;i<3;i++)k.c('black',.03,.5,-.6+i*.2,3.25,-.45,{n:6});
+      k.c('conc',.3,2.9,1.05,1.6,-1,{t:.22,n:22}).t('red',.235,.03,1.05,2.75,-1).t('red',.25,.03,1.05,2.4,-1); belt(k,.85,.62); k.pipe('red',.08,[.4,1.1,-.45],[1.05,1.1,-.45],[1.05,1.1,-.75]); k.add(new T.CylinderGeometry(.13,.2,.5,seg(12),1,true),'dark',-.4,.85,.42,1.15,0,0).b([0xff7a1f,0,.5,2.6],.14,.04,.5,-.4,.82,.5,0,.4); panel(k,1.05,1.1,.1);
+      for(let i=0;i<5;i++)p.b([[0xff8a2a,0,.6,2.4],[0xff6a1c,0,.6,1.8],[0xe0481a,0,.6,1.1],[0x9a3a22,.3,.6,.4],[0x6d6a68,.8,.5,0]][i],.34,.12,.2,-1.05+i*.5,0,0); return ['slide',0,.72,.85,.25,.3]; },
+    batt(k,p) { pad(k); belt(k,.8,.8);
+      k.b('white',2.6,1.7,1.2,0,1.05,-.75).b('green',2.62,.22,1.22,0,1.6,-.75).b('galv',2.66,.08,1.26,0,1.94,-.75).b('silicon',1.1,.5,.04,-.6,1.1,-.13); for(let i=0;i<4;i++)k.b('white',.03,.5,.05,-1.0+i*.27,1.1,-.12);
+      for(const x of [-.75,.05]){k.b('galv',.5,.75,.5,x,1.55,.55).b('yellow',.52,.1,.52,x,1.85,.55).c('steel',.05,.35,x,1.1,.8,{n:10}).c('dark',.09,.08,x,.98,.8,{n:12});}
+      k.b('wood',.75,.08,.6,.85,.24,-.0); for(let i=0;i<9;i++)k.c(i%2?'black':'green',.09,.32,.62+(i%3)*.22,.45,-.02+(i/3|0)*.2-.17,{n:14}).c('brass',.035,.05,.62+(i%3)*.22,.63,-.02+(i/3|0)*.2-.17,{n:8});
+      for(const x of [-.7,.7]){k.c('steel',.34,.5,x,2.24,-.75,{rz:PI/2,n:24});k.c('copper',.36,.3,x,2.24,-.75,{rz:PI/2,n:24});} panel(k,1.02,1.45,.12); k.b('lampG',.5,.05,.03,.75,1.6,-.12);
+      for(let i=0;i<8;i++)p.c('black',.075,.2,-1.1+i*.3,.1,0,{n:12}).c('yellow',.077,.08,-1.1+i*.3,.24,0,{n:12}).c('brass',.03,.04,-1.1+i*.3,.3,0,{n:8}); return ['slide',0,.83,.8,.3,.3]; },
+    robo(k,p) { pad(k);
+      for(const x of [-1.2,1.2])k.b('galv',.12,2.8,.12,x,1.6,-1).b('galv',.12,.12,1.9,x,2.95,-.1); k.b('yellow',2.6,.2,.16,0,2.95,-1).b('yellow',2.6,.16,.16,0,2.95,.7); for(const x of [-1.2,1.2])k.b('galv',.12,2.8,.12,x,1.6,.8);
+      k.b('white',1.9,1.3,.5,0,.85,-1).b('screen',.8,.45,.03,-.4,1.1,-.73).b('silicon',.6,.45,.03,.5,1.1,-.73); k.c('hazard',.52,.12,-.35,.24,.1,{n:28}).c('galv',.44,.05,-.35,.32,.1,{n:28});
+      const R=(x,z,y,a)=>{for(const s of [-.11,.11]){k.c('dark',.055,.36,x+s,y+.22,z,{n:12}).c('white',.075,.3,x+s,y+.52,z,{n:14}).b('dark',.12,.07,.22,x+s,y+.03,z+.03);}k.b('dark',.3,.1,.18,x,y+.7,z).b('white',.42,.44,.26,x,y+.98,z).b(a,.2,.12,.02,x,y+1.04,z+.135).c('dark',.05,.1,x,y+1.24,z,{n:10}).s('white',.17,x,y+1.4,z,[1,.95,1]).b('black',.24,.09,.08,x,y+1.42,z+.12).b('lampB',.05,.035,.02,x-.05,y+1.42,z+.165).b('lampB',.05,.035,.02,x+.05,y+1.42,z+.165);for(const s of [-1,1])k.s('dark',.08,x+s*.27,y+1.12,z).c('white',.055,.26,x+s*.29,y+.95,z,{n:12}).c('dark',.045,.24,x+s*.29,y+.72,z+.03,{n:10,rx:.25}).s('dark',.055,x+s*.29,y+.58,z+.07);}; R(-.35,.1,.34,'lampB'); R(.95,.35,.18,'red');
+      panel(k,-1.15,1.2,1.0); p.c('yellow',.15,.3,0,-.1,0).b('yellow',.13,.65,.13,-.12,-.45,0,0,0,-.35).s('dark',.1,-.24,-.78,0).b('yellow',.1,.42,.1,-.12,-.95,.0,0,0,.5).b('dark',.16,.06,.1,-.02,-1.15,0); return ['sway',.3,2.75,-.1,1.4,.9]; },
+    sat(k,p) { pad(k);
+      k.b('white',2.6,.35,2.5,0,.36,0).c('dark',.55,.12,0,.6,0,{n:32}).t('hazard',.62,.03,0,.56,0,{n:32}); for(const x of [-1.2,1.2])for(const z of [-1.1,1.1])k.b('white',.1,2.6,.1,x,1.75,z); for(const z of [-1.1,1.1])k.b('white',2.5,.1,.1,0,3.05,z); for(const x of [-1.2,1.2])k.b('white',.1,.1,2.3,x,3.05,0); k.b('galv',.8,.12,.8,0,3.1,0).b('lampY',.6,.03,.6,0,3.03,0);
+      k.b('galv',.5,.7,.4,-.95,.85,-.85).c('steel',.16,.8,.95,.95,-.85,{n:18}).s('steel',.16,.95,1.36,-.85,[1,.6,1]); panel(k,-.95,1.1,1.0); k.b('galv',.9,.1,1.1,0,3.1,0);
+      p.c('galv',.12,.5,0,.05,0).b('brass',.62,.8,.6,0,.7,0).b('dark',.5,.04,.5,0,1.13,0); for(let i=0;i<4;i++)p.b([0xd9a441,.9,.25+.1*(i%2)],.03,.7,.5,(i<2?-1:1)*.32,.7,(i%2?-1:1)*.04,(i%2)*.03); for(const s of [-1,1]){p.c('steel',.025,.24,s*.42,.75,0,{rz:PI/2,n:8});for(let i=0;i<2;i++)p.b('silicon',.27,.62,.025,s*(.68+i*.3),.75,0).b('steel',.285,.02,.03,s*(.68+i*.3),.75,0);} p.l('white',[[0,0],[.16,.03],[.28,.12],[.29,.12],[.17,.0],[0,-.02]],0,1.2,0,{n:24}).c('steel',.012,.25,0,1.32,0,{n:6}).s('red',.03,0,1.45,0); return ['y',0,.62,0,.5]; },
+    quant(k,p,g) { pad(k);
+      k.c('dark',1.2,.4,0,.38,0,{n:40}).t('lampB',1.2,.02,0,.5,0,{n:40}).c('steel',1.1,.05,0,.6,0,{n:40}).c('dark',1.1,.3,0,3.25,0,{n:40}).c('galv',.7,.15,0,3.45,0,{n:30}); for(let i=0;i<4;i++){const a=i*PI/2+PI/4;k.c('steel',.05,2.5,Math.cos(a)*1.02,1.85,Math.sin(a)*1.02,{n:12});}
+      const T2=[[2.95,.62],[2.55,.55],[2.15,.46],[1.78,.37],[1.45,.28]]; T2.forEach(([y,q],i)=>{k.c('brass',q,.05,0,y,0,{n:32});if(i<4)for(let j=0;j<8;j++){const a=j/8*PI*2+i*.2,Y=T2[i+1][0];k.c('brass',.016,y-Y,Math.cos(a)*T2[i+1][1]*.85,(y+Y)/2,Math.sin(a)*T2[i+1][1]*.85,{n:6});}for(let j=0;j<6;j++){const a=j/6*PI*2;k.t('copper',.055,.012,Math.cos(a)*q*.6,y-.1,Math.sin(a)*q*.6,{n:12});}});
+      k.c('brass',.16,.4,0,1.2,0,{n:20}).b('silicon',.2,.2,.2,0,.92,0).b('lampB',.1,.03,.1,0,.8,0); g.add(new T.CylinderGeometry(1.0,1.0,2.5,seg(36),1,true),'glass',0,1.85,0); panel(k,0,1.1,1.2); k.pipe('ice',.06,[1.3,.2,-.6],[1.3,3.25,-.6],[.95,3.25,-.45]); k.b('dark',.5,1.3,.4,-1.1,.85,1.05).b('screen',.4,.9,.02,-1.1,.95,1.26);
+      p.t('lampB',.78,.018,0,0,0,{n:36}); for(let i=0;i<5;i++){const a=i/5*PI*2;p.s('lampB',.04,Math.cos(a)*.78,0,Math.sin(a)*.78);} return ['y',0,1.45,0,1.6]; },
+    port(k,p) { pad(k);
+      k.c('conc',1.25,.3,-.05,.32,0,{n:40}).c('dark',.7,.06,-.05,.5,0,{n:32}).t('hazard',1.0,.03,-.05,.48,0,{n:36}); for(let i=0;i<8;i++){const a=i/8*PI*2+.2;k.c('lampY',.04,.06,-.05+Math.cos(a)*1.12,.5,Math.sin(a)*1.12,{n:10});}
+      for(let i=0;i<4;i++){const a=i*PI/2+PI/4;k.b('galv',.07,.5,.07,-.05+Math.cos(a)*.45,.7,Math.sin(a)*.45,-a,0,.35);} k.l('white',[[.42,0],[.5,.25],[.5,1],[.42,1.45],[.27,1.8],[.12,1.98],[0,2.02]],-.05,.9,0,{n:34}).l('dark',[[.3,0],[.42,.2]],-.05,.7,0,{n:28}).t('red',.505,.03,-.05,1.4,0,{n:34}).t('steel',.48,.025,-.05,2.2,0,{n:34}); for(let i=0;i<4;i++){const a=i*PI/2+.5;k.add(rod(.1,.04,18),'glass',-.05+Math.cos(a)*.49,1.72,Math.sin(a)*.49,PI/2,0,a-PI/2).t('steel',.105,.018,-.05+Math.cos(a)*.5,1.72,Math.sin(a)*.5,{rx:0,ry:PI/2-a,n:18});}
+      for(const x of [1.02,1.3])for(const z of [-.95,-.67])k.b('red',.05,3.2,.05,x,1.75,z); for(let i=0;i<9;i++)k.b('red',.3,.035,.3,1.16,.4+i*.37,-.81); k.b('galv',.9,.08,.22,.75,2.3,-.5,-.55).b('yellow',.9,.03,.03,.75,2.5,-.4,-.55); k.c('white',.3,.9,-1.0,.7,-.95,{n:22}).s('white',.3,-1,1.15,-.95,[1,.6,1]).pipe('ice',.05,[-1,.4,-.7],[-.75,.4,-.45],[-.5,.55,-.3]); panel(k,1.05,1.0,.85);
+      k.c('galv',.06,.7,-1.05,.5,.95,{n:12}); p.l('white',[[0,0],[.2,.03],[.38,.14],[.46,.24],[.47,.23],[.39,.11],[.2,-.01],[0,-.03]],0,0,0,{n:28,rx:.7}).c('steel',.015,.4,0,.17,.14,{n:6,rx:.7}).s('red',.04,0,.33,.27).c('galv',.07,.16,0,-.06,0); return ['y',-1.05,.95,.95,.7]; }
   };
   const PD = { // Produkte für die Bilder im Kaufmenü
     fog(k){for(const [x,y,z,r] of [[0,0,0,.5],[.5,-.1,0,.36],[-.5,-.08,.05,.4],[.18,.28,-.1,.36],[-.2,.2,.15,.36]])k.s('cremeW',r,x,y,z);},
@@ -444,7 +549,17 @@ const Models = (() => {
     lim(k){bottle(k,'lemon','red',0,-.75,0,4.6);k.c('white',.35,.35,0,-.2,0).s('lemon',.12,0,-.2,.33);}, cream(k){k.l('wafer',[[0,-.9],[.36,0],[0,0]]).s('cremeP',.38,-.05,.12,0).s('cremeW',.32,.05,.5,0).s('fruit',.1,.05,.85,0);},
     bolt(k){k.c('white',.36,1.1,0,-.15,0).s('white',.36,0,.4,0,[1,.6,1]).c('red',.365,.2,0,.15,0).c('brass',.09,.25,0,.68,0).t('red',.13,.03,0,.8,0);}, dung(k){k.b('sack',.95,.35,.65,0,-.45,0,.3).b('sack',.95,.35,.65,.05,-.1,0,.15).b('sack',.95,.35,.65,0,.25,0,.35).b('green',.5,.02,.4,0,.44,0,.35);},
     bow(k){for(let i=0;i<9;i++)k.b(i%2?'teal':'steel',.1,.85,.85,-.44+i*.11,-.05,0);k.b('dark',1.1,.06,.6,0,.42,0).c('copper',.06,.2,.3,.5,0).c('copper',.06,.2,-.3,.5,0);}, chip(k){k.b('black',.95,.14,.95,0,0,0,.4).b('silicon',.5,.05,.5,0,.09,0,.4);for(let i=0;i<6;i++)for(const s of [-1,1]){const a=.4,x=-.37+i*.15,z=s*.53;k.b('brass',.05,.05,.16,x*Math.cos(a)+z*Math.sin(a),-.03,-x*Math.sin(a)+z*Math.cos(a),a);}},
-    rock(k){k.l('white',[[.24,-.8],[.28,-.2],[.27,.35],[.15,.7],[0,.95]]).c('red',.285,.16,0,.2,0).l('dark',[[.22,-.95],[.1,-.78]]);for(let i=0;i<4;i++){const a=i*PI/2+.6;k.b('red',.36,.42,.05,Math.cos(a)*.36,-.6,-Math.sin(a)*.36,a);}}, fus(k){k.s('plasma',.36).t('steel',.6,.06,0,0,0,{rx:1.2}).t('copper',.72,.05,0,0,0,{rx:.3,ry:.5});}
+    rock(k){k.l('white',[[.24,-.8],[.28,-.2],[.27,.35],[.15,.7],[0,.95]]).c('red',.285,.16,0,.2,0).l('dark',[[.22,-.95],[.1,-.78]]);for(let i=0;i<4;i++){const a=i*PI/2+.6;k.b('red',.36,.42,.05,Math.cos(a)*.36,-.6,-Math.sin(a)*.36,a);}}, fus(k){k.s('plasma',.36).t('steel',.6,.06,0,0,0,{rx:1.2}).t('copper',.72,.05,0,0,0,{rx:.3,ry:.5});},
+    wash(k){const c=['cremeW',[0x86b7cf,0,.95],[0xe4b8a9,0,.95],'cremeW'];for(let i=0;i<4;i++)k.b(c[i],1.25,.26,.85,(i%2)*.05,-.5+i*.29,0,.3);},
+    fish(k){k.add(new T.SphereGeometry(.5,20,14),[0xe0702a,.1,.35],.1,0,0,0,0,0,[1.35,.8,.45]).add(new T.ConeGeometry(.34,.45,4),[0xc95a1c,.1,.4],-.68,0,0,0,0,-PI/2,[1.2,1,.3]).add(new T.ConeGeometry(.2,.3,4),[0xc95a1c,.1,.4],.05,.45,0,0,0,.4,[1,1,.3]).s('black',.06,.5,.1,.19);},
+    cool(k){const I=[0x7cc3e2,.05,.15];k.b(I,1.3,.45,.9,0,-.45,0,.25).add(new T.SphereGeometry(.4,18,12),[0x9fb0b6,.5,.3],.1,-.02,.1,0,.25,0,[1.4,.55,.5]).add(new T.ConeGeometry(.25,.35,4),[0x8496a0,.5,.3],-.58,-.02,.27,0,.25,-PI/2,[1.2,1,.3]).s('black',.045,.5,.06,.17);},
+    oxy(k){k.c('white',.36,1.15,0,-.15,0).s('white',.36,0,.42,0,[1,.6,1]).c('blue',.365,.25,0,.05,0).c('brass',.09,.25,0,.7,0).t('blue',.14,.03,0,.82,0);},
+    steel(k){for(const [x,y] of [[-.32,-.45],[.32,-.45],[0,-.1]])k.b('steel',.55,.32,1.2,x,y,0,.35);k.b([0xff7a1f,0,.6,1.6],.55,.32,1.2,0,.24,0,.35);},
+    batt(k){k.c('black',.36,1,0,-.2,0).c('yellow',.365,.4,0,.28,0).c('brass',.14,.16,0,.56,0);},
+    robo(k){k.b('white',.8,.62,.6,0,.3,0,.2).b('black',.6,.26,.1,.05,.33,.3,.2).s('lampB',.07,-.09,.34,.36).s('lampB',.07,.2,.34,.31).c('dark',.12,.15,0,-.08,0).b('white',.95,.55,.5,0,-.42,0,.2).c('steel',.02,.3,0,.7,0).s('red',.06,0,.87,0);},
+    sat(k){k.b('brass',.5,.65,.45,0,0,0,.3);for(const s of [-1,1])k.b('silicon',.6,.5,.03,s*.62,0,-s*.2,.3).c('steel',.02,.2,s*.3,0,-s*.1,{rz:PI/2,ry:.3});k.l('white',[[0,0],[.2,.04],[.33,.16],[.2,.02],[0,-.02]],0,.38,0);},
+    quant(k){k.s([0x3a6fb0,.1,.2,.25],.62,0,.05,0);k.t('lampB',.75,.02,0,.05,0,{rx:1.2}).t('lampB',.75,.02,0,.05,0,{rx:1.9,ry:.5});k.s('cremeW',.2,.2,.2,.5,[1.4,.7,.5]).s('cremeW',.15,-.1,.12,.56,[1.4,.7,.5]);k.c('brass',.4,.14,0,-.72,0);},
+    port(k){k.l('white',[[.5,-.7],[.56,-.4],[.42,.25],[.2,.6],[0,.7]]).l('dark',[[0,-.85],[.45,-.8],[.52,-.68]]).t('red',.5,.04,0,-.1,0).c('glass',.14,.06,0,.12,.45,{rx:PI/2}).t('steel',.15,.03,0,.12,.46,{rx:0});}
   };
   // Zusatzteile je Maschine, nur aus der Nähe
   const X = {
@@ -461,17 +576,29 @@ const Models = (() => {
     bow(k){for(const x of [-1.24,1.24])for(const y of [.35,1,1.95])k.b('galv',.06,.12,.08,x,y,.14);for(const x of [-.375,.375])k.b('stain',.015,1.4,.02,x,1.0,.155);for(const x of [-.55,.2,.95]){k.b('stain',.03,.16,.05,x,1.42,.18);}sign(k,-1.08,1.75,.18,0,.1);k.c('stain',.26,.06,.8,.53,.85);ring(k,.24,.57,10,.8,.85);cable(k,[1.05,2.1,.1],[.8,.7,.75],.3,.028);valve(k,1.35,1.15,.36,.08);gauge(k,1.3,1.5,.27,0,.08);k.b('hazard',1.5,.05,.02,-.4,.72,1.205);for(let i=0;i<3;i++)ring(k,.25,2.545,8,-.75+i*.75,-.55);},
     chip(k){for(const y of [.35,1.95])k.b('galv',2.64,.05,2.24,0,y,-.15);k.b('stain',.05,.3,.06,.62,.85,1.02);sign(k,1.18,1.55,.96,0,.09);for(let i=0;i<5;i++)k.b('dark',.6,.02,.02,-.6,2.32+i*.07,-.09);flange(k,.25,.6,12,1.1,-1.05);k.pipe('steel',.05,[1.1,2.02,-1.05],[1.1,2.3,-1.05],[.8,2.3,-.7]);k.pipe('blue',.06,[-1.36,.2,-.8],[-1.36,2.35,-.8],[-1.05,2.35,-.6]);k.pipe('red',.06,[-1.36,.2,-.55],[-1.36,2.2,-.55],[-1.05,2.45,-.4]);gauge(k,1.1,1.4,-.78,0,.08);k.c('stain',.02,.9,.95,2.6,.6,{n:6}).b('stain',.3,.02,.02,.95,2.95,.6);plate(k,.85,1.62,.98);},
     rock(k){for(const x of [-.85,-.1]){flange(k,.35,.45,14,x,-.75);gauge(k,x,1.55,-.39);}ring(k,.28,2.38,14,.75,.35,'stain');ring(k,.28,1.02,14,.75,.35,'stain');sign(k,-.475,1.6,-.44,0,.12);valve(k,-.475,2.87,-.75,.09);for(let i=0;i<4;i++)k.pipe('red',.02,[1.15,.4+i*.7,-.05],[1.35,1.1+i*.7,-.05]);cable(k,[1.05,2.2,.05],[.85,1.9,.2],.2,.03);cable(k,[-.75,1.06,.55],[-.3,.5,-.45],.15,.024);k.b('hazard',.82,.06,.52,-.75,.72,.95);k.b('steel',.3,.04,.3,-.1,.2,.1);},
-    fus(k){ring(k,1.24,.64,30,0,0,'stain');k.t('hazard',1.302,.03,0,.42,0,{n:36});for(let i=0;i<6;i++){const a=i/6*PI*2+.26;gauge(k,Math.cos(a)*1.3,.36,Math.sin(a)*1.3,PI/2-a,.07);const b=a+.26;cable(k,[Math.cos(b)*1.2,.62,Math.sin(b)*1.2],[Math.cos(b)*.32,2.45,Math.sin(b)*.32],-.35,.026);}k.c('stain',.3,.06,0,2.37,0);ring(k,.27,2.41,10,0,0);sign(k,0,.36,1.32,0,.1);for(let i=0;i<12;i++){const a=(i+.5)/12*PI*2;k.b('stain',.14,.1,.14,Math.cos(a)*.78,1.68,Math.sin(a)*.78,-a);}}
+    fus(k){ring(k,1.24,.64,30,0,0,'stain');k.t('hazard',1.302,.03,0,.42,0,{n:36});for(let i=0;i<6;i++){const a=i/6*PI*2+.26;gauge(k,Math.cos(a)*1.3,.36,Math.sin(a)*1.3,PI/2-a,.07);const b=a+.26;cable(k,[Math.cos(b)*1.2,.62,Math.sin(b)*1.2],[Math.cos(b)*.32,2.45,Math.sin(b)*.32],-.35,.026);}k.c('stain',.3,.06,0,2.37,0);ring(k,.27,2.41,10,0,0);sign(k,0,.36,1.32,0,.1);for(let i=0;i<12;i++){const a=(i+.5)/12*PI*2;k.b('stain',.14,.1,.14,Math.cos(a)*.78,1.68,Math.sin(a)*.78,-a);}},
+    wash(k){ring(k,.62,1.12,0);for(let i=0;i<12;i++){const a=i/12*PI*2;k.c('stain',.022,.05,-.45+Math.cos(a)*.66,1.12+Math.sin(a)*.66,.14,{rx:PI/2,n:6});}gauge(k,.75,1.3,.13);gauge(k,1.05,1.3,.13);valve(k,1.36,1.2,-.7,.1);sign(k,.42,1.32,.12,0,.09);plate(k,-1.02,1.72,.11);vents(k,'galv',.5,4,.75,1.0,.12);cable(k,[.7,2.3,-.2],[-.6,2.3,-.3],.02,.025);},
+    fish(k){gauge(k,.55,1.22,1.24,0,.08);valve(k,1.3,1.56,-.8,.11);k.b('stain',.3,.3,.4,1.15,.36,-1.15).c('stain',.1,.3,1.15,.6,-1.15);sign(k,-.8,.75,1.02,-.68,.12);cable(k,[1.05,1.4,1.25],[1.2,.5,-.9],.1,.022);flange(k,.3,2.12,12,-.95,-.95);plate(k,-.3,.75,1.22,-.25);},
+    cool(k){for(const y of [.45,1.75])k.b('stain',.06,.16,.07,-1.12,y,.28);gauge(k,.25,1.55,.27);sign(k,-.62,1.5,.29,0,.12);for(const x of [-.6,.6])for(let i=0;i<4;i++)k.b('steel',.84,.012,.018,x,2.82,-.55,i*PI/4);valve(k,1.36,1.2,-.12,.08);k.b('hazard',1,.06,.04,-.6,.32,.27);cable(k,[.75,1.5,.3],[.9,2.4,-.0],.1,.022);},
+    oxy(k){flange(k,.48,.8,18,-.7,-.6);flange(k,.48,2.05,18,-.7,-.6);gauge(k,.55,1.05,-.31);valve(k,.55,3.55,-.7,.1);sign(k,1.05,1.12,-.35,0,.12);for(let i=0;i<10;i++){const a=i/10*PI*2;k.c('yellow',.013,.45,-.7+Math.cos(a)*.66,2.85,-.6+Math.sin(a)*.66,{n:6});}k.t('yellow',.66,.02,-.7,3.05,-.6).c('galv',.66,.04,-.7,2.62,-.6);k.pipe('blue',.05,[-.6,.7,.6],[-.3,.7,.3],[-.3,1.05,-.5]);cable(k,[.6,1.8,-.2],[-.7,.8,.6],.2,.022);},
+    steel(k){ring(k,.88,1.42,20,-.4,-.45);for(let i=0;i<8;i++){const a=i/8*PI*2;k.b('stain',.07,.9,.05,-.4+Math.cos(a)*.84,.95,-.45+Math.sin(a)*.84,-a+PI/2);}gauge(k,.45,1.15,-.18,.4);sign(k,-.95,1,.2,-.6,.14);for(let i=0;i<3;i++)cable(k,[-.6+i*.2,3.4,-.45],[-.6+i*.25,3.05,-1.1],-.2,.028);k.b('hazard',1.95,.05,.04,-.4,3.1,-.98);k.b('stain',.5,.35,.4,.95,.38,-.35,.3).b('stain',.3,.2,.3,.85,.62,-.35,.8);valve(k,1.05,1.2,-.5,.09);},
+    batt(k){for(const x of [-1.25,1.25])for(const y of [.4,1.85])k.b('galv',.06,.1,.06,x,y,-.13);sign(k,.3,1.25,-.13,0,.12);gauge(k,.65,1.25,-.13);for(const x of [-.75,.05]){ring(k,.2,1.95,6,x,.55);cable(k,[x,1.92,.4],[x+.2,2,-.3],-.15,.022);}k.b('hazard',2.4,.05,.02,0,.7,1.03);plate(k,1.0,.95,-.135);k.pipe('blue',.05,[-1.36,.2,-.7],[-1.36,2.15,-.7],[-1.1,2.2,-.7]);},
+    robo(k){for(const x of [-1.2,1.2])for(const z of [-1,.8]){k.b('stain',.24,.03,.24,x,.2,z);ring(k,.09,.22,4,x,z);}k.b('hazard',2.4,.06,.02,0,2.95,.79);k.b('stain',.3,.16,.3,.3,2.9,-.1).b('galv',.1,.1,1.6,.3,3.02,-.1);cable(k,[.3,2.95,-.2],[-.9,2.95,-.95],.25,.024);gauge(k,.8,.7,-.73);sign(k,-.75,.62,-.74,0,.1);cable(k,[-.35,1.2,-.05],[-.2,1.3,-.73],.3,.016);for(let i=0;i<3;i++)k.c('white',.055,.24,1.05,.32+0*i,-.35+i*.2,{n:12});},
+    sat(k){for(const x of [-1.2,1.2])for(const z of [-1.1,1.1])k.b('stain',.18,.04,.18,x,.56,z);gauge(k,.95,1.0,-.66);k.pipe('blue',.04,[.95,1.5,-.85],[.95,1.9,-.85],[1.12,1.9,-1]);sign(k,0,.36,1.262,0,.1);plate(k,.7,.37,1.262);for(let i=0;i<4;i++)k.b('dark',.9,.02,.03,0,3.18,-.3+i*.2);cable(k,[-.7,.85,-.7],[-.3,.66,-.1],.02,.022);k.b('screen',.34,.22,.02,-.95,1.0,-.64);k.b('hazard',2.5,.04,.02,0,.5,1.262);},
+    quant(k){ring(k,1.14,.63,24,0,0,'stain');ring(k,.95,3.42,18,0,0);for(let i=0;i<5;i++){const a=i*1.25;cable(k,[Math.cos(a)*.35,2.95,Math.sin(a)*.35],[Math.cos(a)*.2,1.8,Math.sin(a)*.2],-.1,.012);}valve(k,1.3,1.5,-.45,.08);sign(k,.8,.38,.91,.72,.1);gauge(k,-.85,.4,.87,-.78,.08);for(let i=0;i<4;i++)k.pipe('steel',.045,[Math.cos(i*1.57)*.5,3.5,Math.sin(i*1.57)*.5],[Math.cos(i*1.57)*.2,3.6,Math.sin(i*1.57)*.2]);},
+    port(k){for(let i=0;i<14;i++){const a=i/14*PI*2;k.c('stain',.018,.04,-.05+Math.cos(a)*.5,1.2,Math.sin(a)*.5,{n:6,rz:PI/2,ry:0});}for(let i=0;i<8;i++)k.b('red',.03,.44,.03,1.02,.58+i*.37,-.81,0,i%2?.75:-.75);gauge(k,-1,.75,-.63);sign(k,-.05,.32,1.27,0,.11);cable(k,[1.05,2.3,-.7],[.42,1.9,-.15],.35,.03);cable(k,[1.05,1.6,-.7],[.45,1.3,-.1],.3,.03);k.b('stain',.5,.3,.35,.35,.62,.95).b('hazard',.52,.05,.37,.35,.78,.95);k.b('white',.2,.35,.02,-.05,1.35,.5);}
   };
   // Umgebungsschatten: ein grobes Raumgitter je Maschine sagt, wie viel Himmel jeder Punkt sieht
   const VX=.1,NX=32,NY=38,slabs=[];
   function volume(p,ix) { const N=NX*NY*NX,o=new Float32Array(N),out=new Uint8Array(N),A=new T.Vector3(),B=new T.Vector3(),D2=new T.Vector3();
     for(let i=0;i<ix.length;i+=3){const a=ix[i]*3,b=ix[i+1]*3,c=ix[i+2]*3;A.set(p[b]-p[a],p[b+1]-p[a+1],p[b+2]-p[a+2]);B.set(p[c]-p[a],p[c+1]-p[a+1],p[c+2]-p[a+2]);const n=Math.max(1,Math.ceil(Math.max(A.length(),B.length(),D2.copy(A).sub(B).length())/.07)),w=A.clone().cross(B).length()/2/(n*n)/(VX*VX*.8);if(!w)continue;
       for(let u=0;u<n;u++)for(let v=0;v<n;v++){let s=(u+.33)/n,t=(v+.33)/n;if(s+t>1){s=1-s;t=1-t;}const x=Math.floor((p[a]+A.x*s+B.x*t+1.6)/VX),y=Math.floor((p[a+1]+A.y*s+B.y*t)/VX),z=Math.floor((p[a+2]+A.z*s+B.z*t+1.6)/VX);if(x>=0&&y>=0&&z>=0&&x<NX&&y<NY&&z<NX)o[(z*NY+y)*NX+x]+=w*(s+t>1?1:1);}}
+    const nr=new Uint8Array(N);for(let z=0;z<NX;z++)for(let y=0;y<NY;y++)for(let x=0;x<NX;x++)if(o[(z*NY+y)*NX+x]>0)for(let c=Math.max(0,z-2);c<=Math.min(NX-1,z+2);c++)for(let b=Math.max(0,y-2);b<=Math.min(NY-1,y+2);b++)for(let a=Math.max(0,x-2);a<=Math.min(NX-1,x+2);a++)nr[(c*NY+b)*NX+a]=1;
     const dirs=[];for(let x=-1;x<2;x++)for(let y=-1;y<2;y++)for(let z=-1;z<2;z++){const m=Math.abs(x)+Math.abs(y)+Math.abs(z);if(m===1||m===3){const l=Math.sqrt(m);dirs.push([x/l,y/l,z/l,1+.45*y/l]);}}let W=0;for(const d of dirs)W+=d[3];const st=[1.15,2.2,3.4,5,7.5];
-    for(let z=0;z<NX;z++)for(let y=0;y<NY;y++)for(let x=0;x<NX;x++){let S=0;for(const d of dirs){let t=1;for(const s of st){const X=Math.round(x+d[0]*s),Y=Math.round(y+d[1]*s),Z=Math.round(z+d[2]*s);if(Y<0){t*=.55;break;}if(X<0||Z<0||X>=NX||Z>=NX||Y>=NY)break;t*=1-Math.min(1,o[(Z*NY+Y)*NX+X]);if(t<.02)break;}S+=t*d[3];}out[(z*NY+y)*NX+x]=S/W*255;}
+    for(let z=0;z<NX;z++)for(let y=0;y<NY;y++)for(let x=0;x<NX;x++){const id0=(z*NY+y)*NX+x;if(!nr[id0]){out[id0]=255;continue;}let S=0;for(const d of dirs){let t=1;for(const s of st){const X=Math.round(x+d[0]*s),Y=Math.round(y+d[1]*s),Z=Math.round(z+d[2]*s);if(Y<0){t*=.55;break;}if(X<0||Z<0||X>=NX||Z>=NX||Y>=NY)break;t*=1-Math.min(1,o[(Z*NY+Y)*NX+X]);if(t<.02)break;}S+=t*d[3];}out[(z*NY+y)*NX+x]=S/W*255;}
     return out; }
-  function machine(id,detail=1) { Q=detail; const k=new Kit(),p=new Kit(),g=new Kit(), mv=D[id](k,p,g); if(detail>.8)X[id](k); Q=1; const sl=Object.keys(D).indexOf(id)+1; if(detail>.8)slabs[sl-1]=volume(k.p,k.i); const o={body:k.geo(sl),part:p.geo(),glass:g.p.length?g.geo():null,mv}; o.body.computeBoundingBox(); o.h=Math.max(1.6,o.body.boundingBox.max.y-.35); return o; }
+  const KINDS=Object.keys(D);
+  function machine(id,detail=1) { Q=detail; const k=new Kit(),p=new Kit(),g=new Kit(), mv=D[id](k,p,g); if(detail>.8)X[id](k); Q=1; const sl=KINDS.indexOf(id)+1; if(detail>.8)slabs[sl-1]=volume(k.p,k.i); const o={body:k.geo(sl),part:p.geo(),glass:g.p.length?g.geo():null,mv}; o.body.computeBoundingBox(); o.h=Math.max(1.6,o.body.boundingBox.max.y-.35); return o; }
   const product = id => { const k=new Kit(); PD[id](k); return k.geo(); };
 
   function balloon(design) { // Heißluftballon: Hülle mit gewölbten Stoffbahnen, Nähten, Schürze, Brenner und Weidenkorb
@@ -499,7 +626,7 @@ const Models = (() => {
     k.c('red',.075,.34,0,0,.05,{rx:PI/2,n:24}).c('dark',.08,.05,0,0,.2,{rx:PI/2}).c('steel',.05,.16,0,0,-.18,{rx:PI/2}).l('steel',[[.05,0],[.062,.06],[.115,.17],[.12,.175],[.108,.17],[.045,0]],0,0,-.24,{rx:-PI/2,n:28}).t('red',.117,.008,0,0,-.415,{rx:0}); k.b('black',.045,.17,.07,0,-.13,.12,0,-.25).b('black',.03,.03,.16,0,-.07,.02); k.c('glass',.048,.16,0,.11,.02,{rx:PI/2,n:18}).c('steel',.05,.02,0,.11,-.07,{rx:PI/2}).c('steel',.05,.02,0,.11,.11,{rx:PI/2}); k.pipe('copper',.012,[0,.11,-.08],[0,.1,-.14],[0,.045,-.16]); k.b('lampG',.02,.008,.05,0,.078,.12); for(let i=0;i<4;i++)k.b('dark',.004,.05,.12,.074,-.03+i*.02,.03);
     k.pipe('rubber',.026,[0,-.02,.22],[.04,-.08,.32],[.12,-.24,.4]); k.b('dark',.09,.1,.22,.02,-.24,.2,0,.5); return k.geo(); }
   const pipe=()=>{const k=new Kit();k.c('steel',.11,1.5,0,0,0,{rz:PI/2,n:14}).c('copper',.17,.05,-.5,0,0,{rz:PI/2,n:14}).c('copper',.17,.05,.5,0,0,{rz:PI/2,n:14}).b('galv',.08,.35,.14,0,-.2,0);return k.geo();};
-  return {slabs,VOL:[VX,NX,NY],Kit,machine,product,balloon,airship,drone,vacuum,pipe,C,low(f){Q=.45;const r=f();Q=1;return r;}};
+  return {KINDS,slabs,VOL:[VX,NX,NY],Kit,machine,product,balloon,airship,drone,vacuum,pipe,C,low(f){Q=.45;const r=f();Q=1;return r;}};
 })();
 
 </script><script>
@@ -547,7 +674,7 @@ const World = (() => {
       .replace('#include <color_fragment>',`#include <color_fragment>
         gR=vMr.y;gM=vMr.x;float code=floor(vMr.w+.5),slab=floor(code/10.),ty=code-slab*10.;vec3 LN=normalize(vLn);if(!gl_FrontFacing)LN=-LN;
         #if __VERSION__ >= 300
-        if(slab>.5){vec3 q=vLp+LN*.11;float zz=clamp((q.z+1.6)/3.2,.017,.983);float v=texture(vol,vec3((q.x+1.6)/3.2,q.y/3.8,(slab-1.+zz)/14.)).r;gAo=mix(.22,1.,smoothstep(.06,.56,v));}
+        if(slab>.5){vec3 q=vLp+LN*.11;float zz=clamp((q.z+1.6)/3.2,.017,.983);float v=texture(vol,vec3((q.x+1.6)/3.2,q.y/3.8,(slab-1.+zz)/${Models.KINDS.length}.)).r;gAo=mix(.22,1.,smoothstep(.06,.56,v));}
         #endif
         #if DETAIL>0
         {vec3 an=abs(LN),q=vLp+vec3(vSeed.x,0.,vSeed.y),w=an*an*an;w/=w.x+w.y+w.z;vec3 c=diffuseColor.rgb;
@@ -674,7 +801,7 @@ const World = (() => {
     maskD=new Uint8Array(21*21*4);mask=new T.DataTexture(maskD,21,21,T.RGBAFormat);mask.magFilter=mask.minFilter=T.NearestFilter;makeSky();makeGrass();
     const inst=(g,m,n)=>{const i=new T.InstancedMesh(g,m,n);i.frustumCulled=false;i.count=0;i.instanceMatrix.setUsage(T.DynamicDrawUsage);scene.add(i);return i;}, shM=new T.MeshBasicMaterial({colorWrite:false,depthWrite:false,side:T.DoubleSide});
     for(const k of G.KS){const hi=Models.machine(k,1),lo=Models.machine(k,.45),o=kinds[k]={hi,h:hi.h};o.b=inst(hi.body,mat,60);o.p=inst(hi.part,mat,60);o.lb=inst(lo.body,matLo,360);o.lp=inst(lo.part,matLo,360);for(const i of [o.b,o.p,o.lb])i.receiveShadow=true;if(hi.glass)o.g=inst(hi.glass,glassM,60);o.shadow=inst(lo.body,shM,360);o.shadow.castShadow=true;o.shadow.visible=false;shadowMs.push(o.shadow);}
-    if(ren.capabilities.isWebGL2){const [,NX,NY]=Models.VOL,L=NX*NY*NX,d=new Uint8Array(L*14);Models.slabs.forEach((v,i)=>d.set(v,L*i));const t=new T.DataTexture3D(d,NX,NY,NX*14);t.format=T.RedFormat;t.type=T.UnsignedByteType;t.minFilter=t.magFilter=T.LinearFilter;t.unpackAlignment=1;t.needsUpdate=true;shU.vol.value=t;}
+    if(ren.capabilities.isWebGL2){const [,NX,NY]=Models.VOL,L=NX*NY*NX,d=new Uint8Array(L*Models.KINDS.length);Models.slabs.forEach((v,i)=>d.set(v,L*i));const t=new T.DataTexture3D(d,NX,NY,NX*Models.KINDS.length);t.format=T.RedFormat;t.type=T.UnsignedByteType;t.minFilter=t.magFilter=T.LinearFilter;t.unpackAlignment=1;t.needsUpdate=true;shU.vol.value=t;}
     pipesI=inst(Models.pipe(),mat,900);{const k=new Models.Kit();k.add(new T.ConeGeometry(.3,.36,4),'lampG',0,.2,0).b('lampG',.17,.3,.17,0,-.1,0);arrows=inst(k.geo(),mat,360);}dronesI=inst(Models.drone(),mat,16);
     const des=[Object.assign([0xb3261e,0xf1ead8,0xe0a526],{stripe:2}),Object.assign([0x1d5b8f,0xf3f1ea,0xd9482b],{stripe:3}),Object.assign([0xe39b1d,0x7d1f2b,0xf5ecd4],{stripe:2})].map(d=>Models.low?Models.balloon(d):0),dl=[0xb3261e,0x1d5b8f,0xe39b1d].map((c,i)=>Models.low(()=>Models.balloon(Object.assign([[0xb3261e,0xf1ead8,0xe0a526],[0x1d5b8f,0xf3f1ea,0xd9482b],[0xe39b1d,0x7d1f2b,0xf5ecd4]][i],{stripe:i===1?3:2}))));
     const rm=new T.MeshLambertMaterial({color:C(0x4a3a28)});for(let i=0;i<9;i++){const b=new T.Mesh(i<5?des[i%3]:dl[i%3],mat);b.userData={base:[Math.cos(i*2.6)*(100+i*24),-6+(i*37%40),Math.sin(i*2.6)*(100+i*24)],ph:i*1.7,rope:new T.Mesh(new T.CylinderGeometry(.03,.03,1,6),rm),anchor:null};b.userData.rope.visible=false;if(i>4)b.scale.setScalar(1.2);scene.add(b,b.userData.rope);balloons.push(b);}
@@ -841,25 +968,30 @@ const GOALS=[
   [()=>'Drücke auf eine Maschine und baue sie aus',s=>Object.values(s.tiles).some(m=>m.l>1)],
   [()=>'Baue eine Abfüllanlage neben den Kondensator',have('rain')],[()=>'Kaufe einer Maschine eine Spezialverbesserung',s=>G.UP.some(u=>u.k&&s.up[u.id])],
   [()=>'Baue eine Eisfabrik',have('sun')],[()=>'Vergrößere die Insel',s=>s.exp>0],[()=>'Mach Strom mit dem Wasserkraftwerk',have('wind')],[()=>'Baue ein Gewächshaus',have('snow')],
-  [()=>'Baue eine Limonadenfabrik',have('lim')],[()=>'Verdiene deinen ersten Jahresring',s=>s.rings>0||G.ringGain()>0],[()=>'Baue eine Eiscremefabrik',have('cream')],[()=>'Baue einen Elektrolyseur',have('bolt')],
-  [()=>'Wechsle die Jahreszeit für dauerhafte Boni',s=>s.rings>0],[()=>'Baue ein Düngerwerk',have('dung')],[()=>'Baue ein Brennstoffzellenwerk',have('bow')],[()=>'Baue eine Chipfabrik',have('chip')],[()=>'Baue ein Treibstoffwerk',have('rock')],[()=>'Zünde den Fusionsreaktor',have('fus')],[()=>'Sammle Jahresringe und Erbstücke',()=>false]];
+  [()=>'Baue eine Wäscherei',have('wash')],[()=>'Baue eine Fischzucht',have('fish')],[()=>'Baue eine Limonadenfabrik',have('lim')],[()=>'Verdiene deinen ersten Jahresring',s=>s.rings>0||G.ringGain()>0],[()=>'Baue ein Tiefkühlwerk',have('cool')],[()=>'Baue eine Eiscremefabrik',have('cream')],[()=>'Baue einen Elektrolyseur',have('bolt')],
+  [()=>'Wechsle die Jahreszeit für dauerhafte Boni',s=>s.rings>0],[()=>'Baue einen Luftzerleger',have('oxy')],[()=>'Baue ein Düngerwerk',have('dung')],[()=>'Baue ein Stahlwerk',have('steel')],[()=>'Baue ein Brennstoffzellenwerk',have('bow')],[()=>'Baue eine Batteriefabrik',have('batt')],[()=>'Baue eine Chipfabrik',have('chip')],[()=>'Baue ein Roboterwerk',have('robo')],[()=>'Baue ein Treibstoffwerk',have('rock')],[()=>'Baue ein Satellitenwerk',have('sat')],[()=>'Zünde den Fusionsreaktor',have('fus')],[()=>'Baue einen Quantenrechner',have('quant')],[()=>'Eröffne den Raumhafen',have('port')],[()=>'Sammle Jahresringe und Erbstücke',()=>false]];
 
 // ---- Vorlagenhelfer: Zahlen aktualisieren sich, ohne Knöpfe neu zu bauen
 let live=[]; const t=fn=>{live.push(fn);return `<span data-i="${live.length-1}"></span>`},dis=fn=>{live.push(fn);return `data-x="${live.length-1}"`},wid=fn=>{live.push(fn);return `data-w="${live.length-1}"`},can=fn=>{live.push(fn);return `data-c="${live.length-1}"`};
 function tick(r){r.querySelectorAll('[data-i]').forEach(e=>set(e,String(live[e.dataset.i]())));r.querySelectorAll('[data-x]').forEach(e=>{const v=!!live[e.dataset.x]();if(e.disabled!==v)e.disabled=v;});r.querySelectorAll('[data-w]').forEach(e=>e.style.width=Math.min(100,live[e.dataset.w]()*100)+'%');r.querySelectorAll('[data-c]').forEach(e=>e.classList.toggle('can',!!live[e.dataset.c]()));}
 
 // ---- Kaufmenü
-const TABS=[['mach','Maschinen'],['up','Fabrik'],['gear','Ausrüstung'],['isle','Insel'],['year','Jahreszeit']]; let tab='mach', shopKey=''; const sel={};
+const TABS=[['mach','Maschinen'],['up','Fabrik'],['gear','Ausrüstung'],['isle','Insel'],['year','Jahreszeit']]; let tab='mach', shopKey='', infoOf=''; const sel={};
+const viel=n=>n.toLocaleString('de-DE',{maximumFractionDigits:1});
+// Was braucht die Maschine, woher kommt es und wie viele Lieferanten passen dazu?
+const needs=(k,link)=>{const d=G.K[k],N=Object.entries(d.need);return `<h4>Das brauchst du dafür</h4>`+(N.length?N.map(([r,n])=>{const c=G.count(r),w=Math.max(1,Math.ceil(n*d.rate/G.K[r].rate-.01)),tag=link?'button':'div';return `<${tag} class="need ${link?'nav':''} ${c?'':'miss'}" ${link?`data-a="j_${r}"`:''}><img src="${icons[r]}" alt=""><span><b>${G.K[r].n}</b><small>liefert ${G.R[r].n}, ${viel(n)} je Stück</small></span><i>${c?'Du hast '+c:'Fehlt noch'}<small>gut ${w>1?"sind":"ist"} ${w}</small></i></${tag}>`;}).join(''):`<p class="d">Nichts, nur freie Luft. Damit fängt jede Fabrik an.</p>`);};
+const explain=k=>{const d=G.K[k],les='<p class="les"><kbd data-g="rs"></kbd> zum Weiterlesen</p>',wx=Object.values(G.WX).filter(w=>w.k.includes(k)).map(w=>w.n);return `${les}<h4>So funktioniert es</h4><p class="d">${d.e}</p>${d.by.length?`<h4>Wird gebraucht für</h4><p class="d">${d.by.map(q=>seen(q)||G.count(q)?G.K[q].n:'').filter(Boolean).join(', ')||'Maschinen, die du noch nicht kennst'}</p>`:''}<h4>Tipps</h4><p class="d">${k==='fog'?'Jedes freie Feld daneben bringt 15\u00a0% mehr.':'Gute Nachbarn sind '+Object.keys(d.need).map(r=>G.K[r].n).join(', ').replace(/, ([^,]*)$/,' und $1')+'. Jeder direkt daneben bringt '+(G.S.up.cop?35:20)+'\u00a0% mehr.'}${wx.length?' Bei '+wx.join(' und ')+' arbeitet sie doppelt so schnell.':''}</p>`;};
 const seen=k=>{const i=G.KS.indexOf(k);return i<2||G.count(k)||G.count(G.KS[i-1])||G.S.season_total>G.K[k].cost*.5};
 const openUps=()=>G.UP.filter(u=>!u.k&&!G.S.up[u.id]&&u.ok(G.S)).sort((a,b)=>a.c-b.c);
 const card=(id,img,name,small,price,canFn,extra='')=>`<button class="card nav ${extra} ${sel[tab]===id?'on':''}" data-id="${id}" ${can(canFn)}>${img?`<img src="${img}" alt="">`:''}<div><strong>${name}</strong>${extra.includes('wide')?'':`<small>${small}</small>`}</div>${extra.includes('wide')?`<small>${small}</small>`:''}<span class="p">${price}</span></button>`;
 const btn=(a,g,label,cost,disFn,alt)=>`<button class="btn nav ${alt?'alt':''}" data-a="${a}" ${dis(disFn)}>${g?kb(g):''}<span>${label}</span><i>${cost||''}</i></button>`;
 const afford=c=>()=>G.S.taler>=c();
 const views={
-  mach:{ids:()=>G.KS.filter(seen),list(){let h='';for(const k of G.KS){if(!seen(k)){h+='<div class="card lock"><strong>Noch gesperrt</strong><small>Baue erst die Maschine davor</small></div>';break;}h+=card(k,icons[k],G.K[k].n,'macht '+G.R[k].n,t(()=>f(G.buildCost(k))),afford(()=>G.buildCost(k)))+(G.count(k)?'':'');}return h;},
-    info(k){const d=G.K[k],s=G.S;return `<img src="${icons[k]}" alt=""><h3>${d.n}</h3><div class="flow">${Object.entries(d.need).map(([r,n])=>`<span><img src="${prod[r]}" alt="">${n}× ${G.R[r].n}</span>`).join('')}${Object.keys(d.need).length?'<em>→</em>':''}<span><img src="${prod[k]}" alt="">1× ${G.R[k].n}</span></div><p class="d">${d.d}</p>
-      <dl><dt>Aufgestellt</dt><dd>${t(()=>G.count(k))}</dd><dt>Leistung</dt><dd>${t(()=>f(G.rate[k])+' pro Sekunde')}</dd><dt>Auslastung</dt><dd>${t(()=>status(k))}</dd><dt>Verkaufspreis</dt><dd>${t(()=>f(G.price(k))+' Taler')}</dd></dl>
-      ${btn('place','ok','Selbst aufstellen',t(()=>f(G.buildCost(k))),()=>G.S.taler<G.buildCost(k))}${btn('auto','x','Auf den besten Platz stellen',t(()=>f(G.buildCost(k))),()=>G.S.taler<G.buildCost(k)||!G.best(k),1)}${G.count(k)?'<p class="q" style="margin-top:10px">Verbessern: Schließe das Menü und drücke auf der Insel auf die Maschine.</p>':''}`;}, a:'place',x:'auto'},
+  mach:{ids:()=>G.KS.filter(seen),list(){let h='';for(const k of G.KS){if(!seen(k)){h+=`<div class="card lock"><strong>Noch gesperrt</strong><small>Baue zuerst: ${G.K[G.KS[G.KS.indexOf(k)-1]].n}</small></div>`;break;}h+=card(k,icons[k],G.K[k].n,'macht '+G.R[k].n,t(()=>f(G.buildCost(k))),afford(()=>G.buildCost(k)))+(G.count(k)?'':'');}return h;},
+    info(k){const d=G.K[k];return `<div class="kopf"><img src="${icons[k]}" alt=""><div><h3>${d.n}</h3><p class="d">${d.d}</p></div></div><div class="flow"><span><img src="${prod[k]}" alt=""><b>macht ${G.R[k].n}, ${t(()=>f(G.price(k)))} Taler je Stück</b></span></div>
+      ${needs(k,true)}
+      ${btn('place','ok','Selbst aufstellen',t(()=>f(G.buildCost(k))),()=>G.S.taler<G.buildCost(k))}${btn('auto','x','Auf den besten Platz stellen',t(()=>f(G.buildCost(k))),()=>G.S.taler<G.buildCost(k)||!G.best(k),1)}
+      ${explain(k)}${G.count(k)?`<h4>Deine Maschinen</h4><dl><dt>Aufgestellt</dt><dd>${t(()=>G.count(k))}</dd><dt>Leistung</dt><dd>${t(()=>f(G.rate[k])+' pro Sekunde')}</dd><dt>Auslastung</dt><dd>${t(()=>status(k))}</dd></dl><p class="q">Verbessern: Schließe das Menü und drücke auf der Insel auf die Maschine.</p>`:''}`;}, a:'place',x:'auto'},
   up:{ids:()=>{const o=openUps().map(u=>u.id);return o.length?o:['none'];},list(){const o=openUps();return o.length?o.map(u=>card(u.id,u.k?icons[u.k]:'',u.n,u.d,f(u.c),afford(()=>u.c))).join(''):'<div class="card lock"><strong>Gerade nichts offen</strong><small>Verdiene mehr Taler, dann kommen neue dazu</small></div>';},
     info(id){const u=G.UP.find(u=>u.id===id),n=G.UP.filter(u=>!u.k&&G.S.up[u.id]).length;return (u?`${u.k?`<img src="${icons[u.k]}" alt="">`:''}<h3>${u.n}</h3><p style="font-size:19px">${u.d}</p>${u.k?`<dl><dt>Leistung jetzt</dt><dd>${t(()=>f(G.speed(u.k)))}</dd><dt>Leistung danach</dt><dd>${t(()=>f(G.speed(u.k)*2))}</dd></dl>`:''}${btn('research','ok','Kaufen',f(u.c),()=>G.S.taler<u.c)}`:'<h3>Nichts offen</h3>')+btn('resall','x','Alle bezahlbaren kaufen','',()=>!openUps().some(u=>u.c<=G.S.taler),1)+`<p class="q" style="margin-top:12px">${n} von ${G.UP.filter(u=>!u.k).length} gekauft. Spezialverbesserungen kaufst du direkt an der Maschine.</p>`;},a:'research',x:'resall'},
   gear:{ids:()=>Object.keys(G.PU),list(){return Object.entries(G.PU).map(([id,u])=>{const l=()=>G.S.pu[id]||0;return card(id,'',u.n,u.d,t(()=>l()>=u.max?'Voll ausgebaut':'Stufe '+l()+' · '+f(G.puCost(id))),()=>l()<u.max&&G.S.taler>=G.puCost(id));}).join('');},
@@ -875,7 +1007,7 @@ function shop(force){
   const k=[tab,sel[tab],G.ver,ids.join(),Input.dev,Input.ps].join('|'); if(!force&&k===shopKey){tick($('shop'));set($('cash'),f(G.S.taler));return;} shopKey=k; live=[];
   const ae=document.activeElement,inInfo=ae&&$('info').contains(ae)?ae.dataset.a:null,inList=ae&&$('list').contains(ae),top=$('list').scrollTop;
   $('tabs').innerHTML=TABS.map(([i,n])=>`<button class="${tab===i?'on':''} ${dot(i)?'dot':''}" data-tab="${i}" tabindex="-1">${n}</button>`).join('');
-  $('list').innerHTML=v.list(); $('info').innerHTML=v.info(sel[tab]); $('list').scrollTop=top;
+  $('list').innerHTML=v.list(); $('info').innerHTML=v.info(sel[tab]); $('list').scrollTop=top; if(infoOf!==tab+sel[tab]){infoOf=tab+sel[tab];$('info').scrollTop=0;}
   for(const c of $('list').querySelectorAll('[data-id]')){const n=tab==='mach'?G.count(c.dataset.id):0;if(n)c.insertAdjacentHTML('beforeend',`<span class="n">${n}</span>`);}
   tick($('shop')); glyphs(); set($('cash'),f(G.S.taler)); set($('cinc'),'+'+f(G.S.inc)+' pro Sekunde');
   if(inInfo){const b=$('info').querySelector(`[data-a="${inInfo}"]`);(b&&!b.disabled?b:cur()).focus({preventScroll:true});}else if(inList||force)cur()?.focus({preventScroll:!force});
@@ -887,6 +1019,7 @@ function openShop(tb){state='shop';act.place=act.move=null;if(tb)tab=tb;$('shop'
 function closeShop(){state='play';$('shop').hidden=true;$('hud').hidden=false;document.activeElement?.blur();Input.clear();Input.lock();}
 const setTab=d=>{const i=TABS.findIndex(x=>x[0]===tab);tab=TABS[(i+d+TABS.length)%TABS.length][0];$('list').scrollTop=0;shop(true);snd(400,.05);};
 const DO={
+  ...Object.fromEntries(G.KS.map(k=>['j_'+k,()=>{if(!seen(k)&&!G.count(k))return deny();sel.mach=k;shop(true);$('info').scrollTop=0;cur()?.scrollIntoView({block:'nearest'});}])),
   place(){const k=sel.mach;if(G.S.taler<G.buildCost(k))return deny();act.place=k;closeShop();}, auto(){A.auto(sel.mach)?buy():deny();}, 
   research(){A.research(sel.up)?buy():deny();}, resall(){let n=0;for(const u of openUps())if(A.research(u.id))n++;n?(buy(),toast(n+' Verbesserungen gekauft')):deny();}, gear(){A.gear(sel.gear)?buy():deny();},
   expand(){if(A.expand()){chord([262,330,392,523]);toast('Die Insel ist gewachsen',1);}else deny();},
@@ -908,6 +1041,7 @@ function mach(){
     <div class="three">${b('lv1','+1',t(()=>f(lv(1)().c)),()=>G.S.taler<lv(1)().c)}${b('lv10','+10',t(()=>f(lv(10)().c)),()=>G.S.taler<lv(10)().c)}${b('lvmax','Max',t(()=>'+'+lv('max')().n),()=>!lv('max')().n)}</div>
     <h3>Spezialverbesserungen</h3><p class="q">Jede verdoppelt die Leistung aller Maschinen dieser Art.</p>
     ${ups.map(u=>s.up[u.id]?`<div class="sp own"><span>${u.n}</span><i>Eingebaut</i></div>`:u===nx?b('spec',u.n+' einbauen',f(u.c),()=>G.S.taler<u.c):`<div class="sp"><span>${u.n}</span><i>${f(u.c)}</i></div>`).join('')}
+    <div class="lex">${needs(k)}${explain(k)}</div>
     <h3>Diese Maschine</h3><div class="two">${b('mv','Versetzen','',()=>false,1)}${b('copy','Noch eine bauen',t(()=>f(G.buildCost(k))),()=>G.S.taler<G.buildCost(k),1)}${b('off',s.off[k]?'Alle einschalten':'Alle pausieren','',()=>false,1)}${b('scrap',sellAsk===mid?'Wirklich verkaufen?':'Verkaufen','+'+f(G.refund(mid)),()=>k==='fog'&&G.count('fog')<2,1)}</div></div>`;
   tick($('mach'));$('mach').querySelector('.in').scrollTop=top;if(foc){const q=$('mach').querySelector(`[data-a="${foc}"]`);(q&&!q.disabled?q:$('mach').querySelector('.nav:not([disabled])'))?.focus({preventScroll:true});}
 }
@@ -924,7 +1058,7 @@ const hasSave=()=>G.S.total>500||G.S.caught>0||G.S.rings>0||Object.keys(G.S.tile
 const padLine=()=>Input.padName?`<b>Controller verbunden.</b> Du kannst direkt losspielen.`:Input.blocked?'Dieser Browser gibt den Controller hier nicht frei.':'Controller anschließen und eine Taste drücken, dann wird er erkannt.';
 let offline=null;
 const PAGES={
-  main:()=>`<h1>Wetterwerk</h1><p class="lead">Baue über den Wolken eine Fabrik, die aus Wolken Wasser, Strom und am Ende Fusionsenergie macht.</p>${hasSave()?M('play','Weiterspielen',f(G.S.taler)+' Taler')+M('new','Neues Spiel'):M('play','Spiel starten')}${M('settings','Einstellungen')}${M('controls','Steuerung')}${M('saves','Spielstand')}<p class="foot" id="padline">${padLine()}</p>`,
+  main:()=>`<h1>Wetterwerk</h1><p class="lead">Baue über den Wolken eine Fabrik, die aus Wolken Wasser, Strom, Roboter und am Ende Raumflüge macht.</p>${hasSave()?M('play','Weiterspielen',f(G.S.taler)+' Taler')+M('new','Neues Spiel'):M('play','Spiel starten')}${M('settings','Einstellungen')}${M('controls','Steuerung')}${M('saves','Spielstand')}<p class="foot" id="padline">${padLine()}</p>`,
   pause:()=>`<h2>Pause</h2>${M('play','Weiterspielen')}${M('settings','Einstellungen')}${M('controls','Steuerung')}${M('saves','Spielstand')}${M('main','Zum Hauptmenü')}<p class="foot">Deine Fabrik läuft weiter: ${f(G.S.inc)} Taler pro Sekunde.</p>`,
   settings:()=>`<h2>Einstellungen</h2>${M('quality','Grafik',Q[opt.quality])}${rng('fov','Sichtfeld',60,100,2,opt.fov,opt.fov+'°')}${rng('pad','Controller-Tempo',.3,2.5,.1,opt.pad,(+opt.pad).toFixed(1).replace('.',','))}${rng('sens','Maus und Touch',.3,2.5,.1,opt.sens,(+opt.sens).toFixed(1).replace('.',','))}${rng('vol','Lautstärke',0,1,.1,opt.vol,proz(opt.vol))}${M('invert','Blick umkehren',opt.invert?'An':'Aus')}${M('rumble','Vibration',opt.rumble?'An':'Aus')}${G.S.up.plan?M('robo','Wartungsroboter',G.S.opt.robo0?'Aus':'An'):''}${M('back','Zurück')}`,
   controls:()=>`<h2>Steuerung</h2><div class="keys">${[['ls','Laufen'],['rs','Umsehen'],['a','Springen, in der Luft halten zum Fliegen'],['l3','Rennen'],['rt','Wolke einsaugen, Maschine aufstellen oder öffnen'],['x','Maschine öffnen und verbessern'],['y','Kaufmenü'],['rb','Angesehene Maschine noch einmal bauen'],['lb','Angesehene Maschine versetzen'],['b','Abbrechen'],['menu','Pause']].map(([g,l])=>kb(g)+'<span>'+l+'</span>').join('')}</div>${M('back','Zurück')}`,
